@@ -17,7 +17,7 @@
 ## Project Development
 
 - [CRC Cards (Object-Oriented Analysis)](CRC-Cards)
-- [Product Backlog](../../issues)
+- [Product Backlog](../issues)
 
 ### Initial Phase:
 - [Initial UI UX Mockups](Initial-UI-UX-Mockups)

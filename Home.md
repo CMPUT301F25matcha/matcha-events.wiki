@@ -1,1 +1,12 @@
 # Welcome to Matcha-events wiki!
+
+## Team Members
+
+| Name | CCID |
+|------|------|
+| Aditya Vaidya | avaidya1|
+| Zifan Li| Zifan12 |
+| William Li | wpli |
+| Mahir Mahbub Islam | mahir2|
+| Caitlin Esslemont | cesslemo |
+| June hu | junseo2 |

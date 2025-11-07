@@ -22,5 +22,5 @@
 ### Initial Phase:
 - [Initial UI UX Mockups](Initial-UI-UX-Mockups)
 - [Initial Sequence Diagram](Initial-Sequence-Diagram)
-
+as
 ---

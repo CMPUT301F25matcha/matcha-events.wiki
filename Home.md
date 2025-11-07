@@ -24,7 +24,7 @@
 - [Initial Sequence Diagram](Initial-Sequence-Diagram)
 
 
-### Middle Phase (Half-Way Checkpoint)
+### Middle Phase: (Half-Way Checkpoint)
 - [Middle UI UX Mockups]
 - [Middle Sequence Diagram]
 

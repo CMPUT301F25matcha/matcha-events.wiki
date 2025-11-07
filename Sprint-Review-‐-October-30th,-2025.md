@@ -22,7 +22,7 @@
 - Caitlin Esslemont
     - Began outlining skeleton code of entrant user stories delete profile, accept event invitation and decline event invitation
     - Used completed CRC cards, UML and figma diagrams to guide outline
-- June hu Esslemont
+- June Hu
     - Worked with Caitlin to make skeleton code, interfaces and XMLs
 
 ## Goals
@@ -40,6 +40,6 @@
 - Caitlin Esslemont
     - Complete rest of the code for self-assigned entrant user stories
     - Include javadoc comments and test cases for respective completed user stories
-- June hu Esslemont
+- June Hu
     - Complete classes for Entrant Notifications and Profile functions 
     - Implement test cases

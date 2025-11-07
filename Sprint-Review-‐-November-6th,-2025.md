@@ -12,6 +12,7 @@
     - Indented item
 - Zifan Li
     - Code Admin Browse Event, Remove Events, Browse Images, Remove Images, Browse Profile, Remove Profile
+    - On FirebaseManager.java, added helper methods for databasing.
 - William Li
     - Indented item
     - Indented item

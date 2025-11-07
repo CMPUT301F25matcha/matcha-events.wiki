@@ -11,8 +11,7 @@
     - Indented item
     - Indented item
 - Zifan Li
-    - Indented item
-    - Indented item
+    - Code Admin Browse Event, Remove Events, Browse Images, Remove Images, Browse Profile, Remove Profile
 - William Li
     - Indented item
     - Indented item

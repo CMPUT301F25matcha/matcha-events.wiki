@@ -27,4 +27,4 @@
 
 ### Sprint Review: 
 - [Sprint Review ‐ October 30th, 2025](Sprint-Review-‐-October-30th,-2025)
-
+- [Sprint Review ‐ November 6th, 2025](Sprint-Review-‐-November-6th,-2025)

@@ -22,7 +22,7 @@
 - Caitlin Esslemont
     - Completed entrant user stories of delete profile, accept event invitation and decline event invitation
     - Added test cases and javadocs for the respective user stories
-- June hu Esslemont
+- June Hu
     - Completed entrant user stories of user notifications, user profile, user profile settings, and registration history
     - Added test cases and javadocs for the user stories
 
@@ -39,5 +39,5 @@
 - Caitlin Esslemont
     - Complete half of the self-assigned entrant user stories for the 2nd milestone
     - Have successful firebase integration for entrant user stories 
-- June hu Esslemont
+- June Hu
     - Testing with firebase and mock user stories

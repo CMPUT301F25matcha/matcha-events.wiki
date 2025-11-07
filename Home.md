@@ -23,6 +23,11 @@
 - [Initial UI UX Mockups](Initial-UI-UX-Mockups)
 - [Initial Sequence Diagram](Initial-Sequence-Diagram)
 
+
+### Middle Phase (Half-Way Checkpoint)
+- [Middle UI UX Mockups]
+- [Middle Sequence Diagram]
+
 ---
 
 ### Sprint Review: 

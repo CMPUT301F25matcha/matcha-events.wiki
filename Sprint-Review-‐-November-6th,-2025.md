@@ -29,8 +29,7 @@
 
 ## Goals
 - Adiya Vaidya
-    - Indented item
-    - Indented item
+    - Implement test cases
 - Zifan Li
     - Over reading break, finish the remaining Admin functionalties. 
 - William Li
@@ -41,5 +40,4 @@
     - Complete half of the self-assigned entrant user stories for the 2nd milestone
     - Have successful firebase integration for entrant user stories 
 - June hu Esslemont
-    - Indented item
-    - Indented item
+    - Testing with firebase and mock user stories

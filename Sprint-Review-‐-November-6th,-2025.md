@@ -21,8 +21,8 @@
     - Indented item
     - Indented item
 - Caitlin Esslemont
-    - Indented item
-    - Indented item
+    - Complete half of the self-assigned entrant user stories for the 2nd milestone
+    - Have successful firebase integration for entrant user stories 
 - June hu Esslemont
     - Indented item
     - Indented item
@@ -40,8 +40,8 @@
     - Indented item
     - Indented item
 - Caitlin Esslemont
-    - Indented item
-    - Indented item
+    - Completed entrant user stories of delete profile, accept event invitation and decline event invitation
+    - Added test cases and javadocs for the respective user stories
 - June hu Esslemont
     - Indented item
     - Indented item

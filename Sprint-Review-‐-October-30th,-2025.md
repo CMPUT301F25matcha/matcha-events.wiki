@@ -12,8 +12,8 @@
     - Indented item
     - Indented item
 - Zifan Li
-    - Indented item
-    - Indented item
+    - Firebase Database, Firebase Storage, help methods for in FirebaseManager.java
+    - Code Admin Browse Event, Remove Events, Browse Images, Remove Images, Browse Profile, Remove Profile
 - William Li
     - Indented item
     - Indented item
@@ -31,8 +31,9 @@
     - Indented item
     - Indented item
 - Zifan Li
-    - Indented item
-    - Indented item
+    - Worked on Admin Dashboard, and other xmls.
+    - Worked on Adapter and Recycler related to Admins.
+    - Setup Firebase
 - William Li
     - Indented item
     - Indented item

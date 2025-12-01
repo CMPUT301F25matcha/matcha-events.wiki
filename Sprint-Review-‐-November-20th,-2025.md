@@ -23,8 +23,7 @@
     - Implemented previous user stories with firebase
     - Began implementation of 2nd milestone user stories
 - June Hu
-    - Indented item
-    - Indented item
+    - Began implementation for 2nd milesone user stories
 
 
 ## Goals
@@ -44,5 +43,4 @@
     - Have nearly all of the self-assigned user stories complete
     - Fix up some of the app UI
 - June Hu
-    - Indented item
-    - Indented item
+    - tweak my last checkpoint user stories so it is compatible with future ones and hook it up to the firebase

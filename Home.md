@@ -33,7 +33,7 @@
 ### Final Phase: (Final Checkpoint)
 - [Final UI UX Mockups](Final-(Final-Checkpoint)-Sequence-Diagram)
 - [Final Sequence Diagram](Final-(Final-Checkpoint)-UI-UX-Mockups)
-- [Final Final Checkpoint UML Diagram](Final-Checkpoint-UML-Diagram)
+- [Final Checkpoint UML Diagram](Final-Checkpoint-UML-Diagram)
 
 
 ---

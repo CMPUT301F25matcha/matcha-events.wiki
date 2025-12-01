@@ -23,8 +23,8 @@
     - Finished majority of self-assigned user stories
     - Cleaned up UI from previous milestone that are no longer needed
 - June Hu
-    - Indented item
-    - Indented item
+    - hooked up previous user stories to the firebase
+    
 
 
 ## Goals
@@ -44,5 +44,5 @@
     - Finish tweaking notification user stories
     - Complete test cases and javadocs for respective completed user stories
 - June Hu
-    - Indented item
-    - Indented item
+    - Finish Uml For entrant
+    - finish and review code

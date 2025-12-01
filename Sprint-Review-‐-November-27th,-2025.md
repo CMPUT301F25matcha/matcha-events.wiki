@@ -8,17 +8,17 @@
    
 ## Progress 
 - Adiya Vaidya
-    - Indented item
-    - Indented item
+    - finishing up implementations for assigned user story
+    - trying to merge all the versions together
 - Zifan Li
-    - Indented item
-    - Indented item
+    - tweaking firebase to be functional for all stories
+    - almost done with assigned user stories
 - William Li
-    - Indented item
-    - Indented item
+    - firebase for the organizer side
+    - most of the organizer assigned stories
 - Mahir Mahbub Islam
-    - Indented item
-    - Indented item
+    - linking up organizer and entrant data
+    - finishing up assigned stories
 - Caitlin Esslemont
     - Finished majority of self-assigned user stories
     - Cleaned up UI from previous milestone that are no longer needed
@@ -29,17 +29,17 @@
 
 ## Goals
 - Adiya Vaidya
-    - Indented item
-    - Indented item
+    - successfully merging every branch
+    - sequence diagram
 - Zifan Li
-    - Indented item
-    - Indented item
+    - admin uml
+    - finishing up user stories and firebase
 - William Li
-    - Indented item
-    - Indented item
+    - organizer uml
+    - finish stories
 - Mahir Mahbub Islam
-    - Indented item
-    - Indented item
+    - organizer side sequence diagram
+    - java docs and testing
 - Caitlin Esslemont
     - Finish tweaking notification user stories
     - Complete test cases and javadocs for respective completed user stories

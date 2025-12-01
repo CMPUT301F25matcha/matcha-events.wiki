@@ -29,6 +29,13 @@
 - [Middle Sequence Diagram](Middle-(Half‐way-Checkpoint)-UI-UX-Mockups)
 - [Middle Halfway Checkpoint UML Diagram](Halfway-Checkpoint-UML-Diagram)
 
+
+### Final Phase: (Final Checkpoint)
+- [Final UI UX Mockups](Final-(Final-Checkpoint)-Sequence-Diagram)
+- [Final Sequence Diagram](Final-(Final-Checkpoint)-UI-UX-Mockups)
+- [Final Final Checkpoint UML Diagram](Final-Checkpoint-UML-Diagram)
+
+
 ---
 
 ### Sprint Review: 

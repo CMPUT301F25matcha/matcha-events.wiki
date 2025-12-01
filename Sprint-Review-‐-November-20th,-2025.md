@@ -8,17 +8,17 @@
    
 ## Progress 
 - Adiya Vaidya
-    - Indented item
-    - Indented item
+    - start implementation for the next check point stories
+    - modified few past stories to be compatible
 - Zifan Li
-    - Indented item
-    - Indented item
+    - Setting up firebase managers
+    - claimed and started implementation for next check point
 - William Li
-    - Indented item
-    - Indented item
+    - Firebase for organizers
+    - split the organizer work and started implementation
 - Mahir Mahbub Islam
-    - Indented item
-    - Indented item
+    - claimed and started implementation
+    - worked on firebase for organizer
 - Caitlin Esslemont
     - Implemented previous user stories with firebase
     - Began implementation of 2nd milestone user stories
@@ -28,17 +28,17 @@
 
 ## Goals
 - Adiya Vaidya
-    - Indented item
-    - Indented item
+    - get done mostly with implementation
+    - complete modification for previous implementation
 - Zifan Li
-    - Indented item
-    - Indented item
+    - finish firebase manager
+    - finish assigned user story
 - William Li
-    - Indented item
-    - Indented item
+    - finish tweaking last userstory implementation
+    - fix firebase
 - Mahir Mahbub Islam
-    - Indented item
-    - Indented item
+    - try finishing assigned stories
+    -fix firebase
 - Caitlin Esslemont
     - Have nearly all of the self-assigned user stories complete
     - Fix up some of the app UI

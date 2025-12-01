@@ -20,8 +20,8 @@
     - Indented item
     - Indented item
 - Caitlin Esslemont
-    - Indented item
-    - Indented item
+    - Implemented previous user stories with firebase
+    - Began implementation of 2nd milestone user stories
 - June Hu
     - Indented item
     - Indented item
@@ -41,8 +41,8 @@
     - Indented item
     - Indented item
 - Caitlin Esslemont
-    - Indented item
-    - Indented item
+    - Have nearly all of the self-assigned user stories complete
+    - Fix up some of the app UI
 - June Hu
     - Indented item
     - Indented item
